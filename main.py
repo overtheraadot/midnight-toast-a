@@ -33,17 +33,18 @@ PANTRY = [
 HOOK = "four pantry staples, three minutes."
 
 STEPS = [
-    "Toast the bread until deeply golden and crackling at the edges.",
+    "Toast the bread until deeply golden, crackling at the edges.",
     "While it toasts, melt 1 tbsp salted butter in a small pan until it "
     "foams, turns nutty-brown and smells like toffee.",
     "Brush it over the hot toast so it soaks into every pore.",
-    "Drizzle 1 tbsp runny honey in slow ribbons, dust with a pinch of "
+    "Drizzle 1 tbsp runny honey in ribbons, dust with a pinch of "
     "cinnamon, and finish with a pinch of flaky sea salt.",
 ]
 
 FINISH = (
     "Sweet, salty, buttery: the crust shatters, the crumb turns to "
-    "honeyed custard. Eat it standing up, over the sink, at midnight."
+    "honeyed custard. Eat it at once, over the sink, while the butter "
+    "still crackles."
 )
 
 
